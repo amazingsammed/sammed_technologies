@@ -1,9 +1,9 @@
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Check } from "lucide-react";
 import { AppIcon } from "@/components/app-icon";
-import { AppScreenshot } from "@/components/app-screenshot";
 import { Badge } from "@/components/badge";
 import { ButtonLink } from "@/components/button";
 import { Container } from "@/components/container";
+import { PhoneFrame } from "@/components/phone-frame";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
 import { apps } from "@/content/apps";
@@ -69,33 +69,50 @@ export function FeaturedAppsSection() {
                 </div>
               </div>
 
-              <div className="mt-6 grid gap-3 sm:grid-cols-2">
-                {featured.screens.map((src, index) => (
-                  <AppScreenshot
-                    key={src}
-                    src={src}
-                    alt={`${featured.name} screenshot ${index + 1}`}
-                    tone="dark"
-                    priority={index === 0}
+              <div className="mt-6 grid gap-6 sm:grid-cols-[0.8fr_1.2fr] sm:items-center">
+                <div className="mx-auto w-full max-w-[200px]">
+                  <PhoneFrame
+                    src={featured.screens[0]}
+                    alt={`${featured.name} screenshot`}
+                    priority
                   />
-                ))}
-              </div>
-
-              <div className="mt-6 flex flex-wrap items-end justify-between gap-5">
-                <div className="flex gap-6">
-                  <div>
-                    <p className="text-xl font-semibold">100K+</p>
-                    <p className="text-xs text-white/40">downloads</p>
-                  </div>
-                  <div>
-                    <p className="text-xl font-semibold">3.8★</p>
-                    <p className="text-xs text-white/40">386 reviews</p>
-                  </div>
-                  <div>
-                    <p className="text-xl font-semibold">Offline</p>
-                    <p className="text-xs text-white/40">study mode</p>
+                </div>
+                <div>
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-white/40">
+                    What&apos;s inside
+                  </p>
+                  <ul className="mt-3 grid gap-2">
+                    {featured.highlights.map((highlight) => (
+                      <li
+                        key={highlight}
+                        className="flex items-start gap-2 text-sm text-white/65"
+                      >
+                        <Check className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
+                        {highlight}
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="mt-6 grid grid-cols-3 gap-2 border-t border-white/10 pt-5">
+                    <div>
+                      <p className="text-lg font-semibold">100K+</p>
+                      <p className="text-[11px] text-white/40">downloads</p>
+                    </div>
+                    <div>
+                      <p className="text-lg font-semibold">386</p>
+                      <p className="text-[11px] text-white/40">reviews</p>
+                    </div>
+                    <div>
+                      <p className="text-lg font-semibold">Offline</p>
+                      <p className="text-[11px] text-white/40">study mode</p>
+                    </div>
                   </div>
                 </div>
+              </div>
+
+              <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-5">
+                <p className="text-xs text-white/40">
+                  Free to download on Google Play.
+                </p>
                 <ButtonLink
                   href={featured.playStore}
                   external
@@ -137,7 +154,13 @@ export function FeaturedAppsSection() {
                 </Reveal>
               ))}
             </div>
-            <p className="mt-4 text-xs leading-relaxed text-white/35">
+            <div className="mt-4 rounded-2xl bg-accent p-5 text-ink">
+              <p className="text-2xl font-semibold tracking-tight">250K+</p>
+              <p className="mt-1 text-xs font-medium text-ink/60">
+                lifetime downloads across our apps
+              </p>
+            </div>
+            <p className="mt-4 text-xs leading-relaxed text-white/45">
               All apps published under Sammed Technologies.{" "}
               <a
                 href={site.playStoreUrl}

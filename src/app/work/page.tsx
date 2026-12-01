@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
 import { AppIcon } from "@/components/app-icon";
-import { AppScreenshot } from "@/components/app-screenshot";
 import { Badge } from "@/components/badge";
 import { ButtonLink } from "@/components/button";
 import { Container } from "@/components/container";
 import { PageHero } from "@/components/page-hero";
+import { PhoneFrame } from "@/components/phone-frame";
 import { CtaSection } from "@/components/sections/cta-section";
 import { apps } from "@/content/apps";
 import { caseStudies } from "@/content/work";
@@ -48,28 +48,24 @@ export default function WorkPage() {
                 <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
                   <div
                     className={cn(
-                      "relative pb-8 lg:pb-0",
+                      "relative mx-auto w-full max-w-[280px]",
                       index % 2 === 1 && "lg:order-2",
                     )}
                   >
-                    <AppScreenshot
+                    <div
+                      className="absolute -inset-6 rounded-[3rem] bg-brand-50"
+                      aria-hidden="true"
+                    />
+                    <PhoneFrame
                       src={app.screens[0]}
                       alt={`${app.name} screenshot`}
-                      className="shadow-card"
+                      className="relative"
                     />
-                    {app.screens[1] ? (
-                      <div className="absolute -bottom-2 -right-4 hidden w-48 overflow-hidden rounded-2xl border-4 border-white shadow-lift sm:block lg:-bottom-8 lg:w-56">
-                        <AppScreenshot
-                          src={app.screens[1]}
-                          alt={`${app.name} screenshot detail`}
-                        />
-                      </div>
-                    ) : null}
-                    <div className="absolute -left-4 -top-4 rounded-2xl bg-white p-2 shadow-card">
+                    <div className="absolute -left-5 top-6 rounded-2xl bg-white p-2 shadow-card">
                       <AppIcon
                         src={app.icon}
                         alt={`${app.name} icon`}
-                        className="h-14 w-14"
+                        className="h-12 w-12"
                       />
                     </div>
                   </div>

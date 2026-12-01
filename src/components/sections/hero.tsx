@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight, Check, Play, Star } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Check, Download, Play } from "lucide-react";
 import { AppIcon } from "@/components/app-icon";
 import { Badge } from "@/components/badge";
 import { ButtonLink } from "@/components/button";
@@ -22,7 +22,9 @@ export function Hero() {
 
             <h1 className="mt-6 max-w-[15ch] text-[2.6rem] font-semibold leading-[1.02] tracking-tight text-white sm:text-6xl lg:text-[4.25rem]">
               Software built in Kumasi.{" "}
-              <span className="text-accent">Used across Ghana.</span>
+              <span className="mt-1 block text-accent">
+                Used across Ghana.
+              </span>
             </h1>
 
             <p className="mt-6 max-w-xl text-base leading-relaxed text-white/60 sm:text-lg">
@@ -85,7 +87,7 @@ function HeroVisual() {
             </span>
             Live on Google Play
           </span>
-          <span className="text-xs text-white/35">{apps.length} apps</span>
+          <span className="text-xs text-white/45">{apps.length} apps</span>
         </div>
 
         <div className="mt-5 grid grid-cols-3 gap-3">
@@ -136,8 +138,8 @@ function HeroVisual() {
                 WAEC Past Questions
               </p>
               <p className="mt-0.5 flex items-center gap-1 text-[10px] text-white/40">
-                <Star className="h-3 w-3 fill-amber-400 text-amber-400" />
-                3.8 · 386 reviews
+                <Download className="h-3 w-3 text-accent" />
+                100K+ downloads
               </p>
             </div>
             <ArrowUpRight className="ml-auto h-4 w-4 text-white/30 transition group-hover:text-accent" />

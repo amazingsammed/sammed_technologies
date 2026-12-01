@@ -56,7 +56,9 @@ export function SiteHeader() {
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-colors duration-300",
         solid
-          ? "border-b border-white/10 bg-ink/90 backdrop-blur-xl"
+          ? open
+            ? "border-b border-white/10 bg-ink"
+            : "border-b border-white/10 bg-ink/90 backdrop-blur-xl"
           : "border-b border-transparent bg-transparent",
       )}
     >
@@ -76,6 +78,7 @@ export function SiteHeader() {
                 <Link
                   key={item.href}
                   href={item.href}
+                  aria-current={active ? "page" : undefined}
                   className={cn(
                     "relative rounded-full px-4 py-2 text-sm transition-colors",
                     active
@@ -119,14 +122,14 @@ export function SiteHeader() {
       <div
         id="mobile-navigation"
         className={cn(
-          "overflow-hidden border-t border-white/10 bg-ink transition-all duration-300 lg:hidden",
+          "fixed inset-x-0 bottom-0 top-[4.5rem] z-40 overflow-y-auto border-t border-white/10 bg-ink transition duration-300 lg:hidden",
           open
-            ? "max-h-[calc(100dvh-4.5rem)] opacity-100"
-            : "max-h-0 opacity-0",
+            ? "visible translate-y-0 opacity-100"
+            : "invisible -translate-y-2 opacity-0",
         )}
       >
-        <div className="max-h-[calc(100dvh-4.5rem)] overflow-y-auto">
-          <Container className="py-6">
+        <div className="pointer-events-none absolute inset-0 grid-lines opacity-30" />
+        <Container className="relative py-6">
             <nav className="flex flex-col" aria-label="Mobile navigation">
               {site.nav.map((item) => {
                 const active =
@@ -136,6 +139,7 @@ export function SiteHeader() {
                   <Link
                     key={item.href}
                     href={item.href}
+                    aria-current={active ? "page" : undefined}
                     className={cn(
                       "flex items-center justify-between border-b border-white/5 py-4 text-lg font-medium",
                       active ? "text-accent" : "text-white/75",
@@ -175,7 +179,6 @@ export function SiteHeader() {
               <span>{site.address}</span>
             </div>
           </Container>
-        </div>
       </div>
     </header>
   );

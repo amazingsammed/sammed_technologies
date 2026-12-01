@@ -15,7 +15,6 @@ import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
 import { ProcessSection } from "@/components/sections/process-section";
 import { CtaSection } from "@/components/sections/cta-section";
-import { StatStrip } from "@/components/stat-strip";
 import { apps } from "@/content/apps";
 import { services } from "@/content/services";
 import { site } from "@/content/site";
@@ -275,7 +274,16 @@ export default function AboutPage() {
 
       <section className="bg-white pb-20">
         <Container>
-          <StatStrip items={site.stats} />
+          <div className="rounded-[2rem] border border-ink/10 bg-ink px-6 py-10 sm:px-10">
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
+              Our promise
+            </p>
+            <p className="mt-3 max-w-3xl text-xl font-medium leading-snug text-white sm:text-2xl">
+              We will not sell you software you do not need. We will tell you
+              what is worth building, what can wait, and what will actually
+              move your business forward.
+            </p>
+          </div>
         </Container>
       </section>
 

@@ -49,14 +49,18 @@ export function WorkSection() {
                 href={`/work#${app.slug}`}
                 className="group flex h-full flex-col overflow-hidden rounded-3xl border border-ink/10 bg-white transition duration-300 hover:-translate-y-1 hover:border-brand-500/30 hover:shadow-lift"
               >
-                <div className="relative aspect-[16/9] overflow-hidden bg-surface">
-                  <Image
-                    src={app.screens[0]}
-                    alt={`${app.name} screenshot`}
-                    fill
-                    className="object-cover transition duration-500 group-hover:scale-[1.03]"
-                    sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
-                  />
+                <div className="relative h-64 overflow-hidden bg-gradient-to-br from-ink via-ink-800 to-brand-900">
+                  <div className="pointer-events-none absolute inset-0 grid-lines opacity-40" />
+                  <div className="absolute left-1/2 top-6 w-36 -translate-x-1/2 sm:w-40">
+                    <div className="absolute -inset-6 rounded-full bg-brand-500/25 blur-2xl" />
+                    <Image
+                      src={app.screens[0]}
+                      alt={`${app.name} screenshot`}
+                      width={133}
+                      height={296}
+                      className="relative w-full rounded-[1.4rem] border-4 border-ink-950/70 shadow-2xl"
+                    />
+                  </div>
                   <span className="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-[11px] font-medium text-ink shadow-sm backdrop-blur">
                     {app.category}
                   </span>

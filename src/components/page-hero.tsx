@@ -25,7 +25,7 @@ export function PageHero({
         {breadcrumb ? (
           <nav
             aria-label="Breadcrumb"
-            className="mb-6 flex flex-wrap items-center gap-2 text-xs text-white/40"
+            className="mb-6 flex flex-wrap items-center gap-2 text-xs text-white/50"
           >
             {breadcrumb.map((item, index) => (
               <span key={`${item.label}-${index}`} className="inline-flex items-center gap-2">

@@ -51,7 +51,7 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-white/40">
+            <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-white/55">
               Company
             </h3>
             <ul className="mt-5 space-y-3 text-sm">
@@ -99,7 +99,7 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-white/40">
+            <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-white/55">
               Services
             </h3>
             <ul className="mt-5 space-y-3 text-sm">
@@ -117,7 +117,7 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-white/40">
+            <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-white/55">
               On Google Play
             </h3>
             <ul className="mt-5 space-y-4">
@@ -138,7 +138,7 @@ export function SiteFooter() {
                       <span className="block truncate text-sm text-white/70 transition-colors group-hover:text-white">
                         {app.name}
                       </span>
-                      <span className="block text-xs text-white/40">
+                      <span className="block text-xs text-white/55">
                         {app.downloads} downloads
                       </span>
                     </span>
@@ -159,7 +159,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="flex flex-col gap-4 border-t border-white/10 py-6 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col gap-4 border-t border-white/10 py-6 text-xs text-white/55 sm:flex-row sm:items-center sm:justify-between">
           <p>
             © {year} {site.name}. All rights reserved.
           </p>

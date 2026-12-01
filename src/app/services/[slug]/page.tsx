@@ -11,6 +11,7 @@ import { SectionHeading } from "@/components/section-heading";
 import { ServiceCard } from "@/components/service-card";
 import { ServiceIcon } from "@/components/service-icon";
 import { services, serviceAccents } from "@/content/services";
+import { site } from "@/content/site";
 import { pageMetadata } from "@/lib/metadata";
 import { cn } from "@/lib/utils";
 
@@ -48,15 +49,34 @@ export default async function ServiceDetailPage({
   if (!service) notFound();
 
   const accent = serviceAccents[service.accent];
+  const titleWords = service.title.split(" ");
+  const titleLast = titleWords.pop();
+  const serviceTitle = (
+    <>
+      {titleWords.join(" ")}{" "}
+      <span className="text-accent">{titleLast}</span>
+    </>
+  );
   const otherServices = services
     .filter((item) => item.slug !== service.slug)
     .slice(0, 3);
+
+  const serviceJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: service.title,
+    serviceType: service.shortTitle,
+    description: service.description,
+    url: `${site.url}/services/${service.slug}`,
+    provider: { "@id": `${site.url}/#organization` },
+    areaServed: { "@type": "Country", name: "Ghana" },
+  };
 
   return (
     <>
       <PageHero
         eyebrow={service.eyebrow}
-        title={service.title}
+        title={serviceTitle}
         description={service.summary}
         breadcrumb={[
           { label: "Services", href: "/services" },
@@ -197,30 +217,6 @@ export default async function ServiceDetailPage({
         </Container>
       </section>
 
-      <section className="bg-surface py-16 sm:py-20">
-        <Container>
-          <div className="grid gap-5 md:grid-cols-3">
-            {service.outcomes.map((outcome, index) => (
-              <Reveal key={outcome} delay={index * 60}>
-                <div className="h-full rounded-2xl border border-ink/10 bg-white p-6">
-                  <span
-                    className={cn(
-                      "font-mono text-xs tracking-widest",
-                      accent.text,
-                    )}
-                  >
-                    0{index + 1}
-                  </span>
-                  <p className="mt-3 text-sm leading-relaxed text-ink/70">
-                    {outcome}
-                  </p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </Container>
-      </section>
-
       <section className="bg-white py-20 sm:py-24">
         <Container>
           <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
@@ -262,6 +258,11 @@ export default async function ServiceDetailPage({
       </section>
 
       <CtaSection />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+      />
     </>
   );
 }

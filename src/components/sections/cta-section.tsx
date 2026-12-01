@@ -48,7 +48,7 @@ export function CtaSection() {
               </ButtonLink>
             </div>
 
-            <p className="mt-5 text-xs text-white/35">
+            <p className="mt-5 text-xs text-white/45">
               {site.email} · {site.phone}
             </p>
           </div>
