@@ -1,16 +1,27 @@
 # Sammed Technologies
 
-Official website for **Sammed Technologies** — a full-stack software studio in
-Pankrono, Kumasi, Ghana. The site presents the studio's services, its apps on
-Google Play, selected work and contact details.
+Official website for **Sammed Technologies** — a registered software company in
+Pankrono, Kumasi, Ghana. We build web, mobile, desktop and business systems, and
+provide software servicing for Microsoft Excel, TallyPrime, Manager.io, Infor
+SunSystems and QuickBooks. The site presents our services, apps on Google Play,
+selected work and contact details.
 
 ## Stack
 
-- Next.js 15 (App Router) with React 19
+- Next.js 16 (App Router) with React 19
 - TypeScript
 - Tailwind CSS 3
 - `lucide-react` icons
-- `next/font` (Geist Sans / Geist Mono)
+- `geist` for self-hosted Geist Sans / Geist Mono
+
+## Company
+
+Sammed Technologies is a registered software company in Ghana, based in
+Pankrono, Kumasi. Our work covers:
+
+- Web, mobile, desktop and business systems development
+- Software servicing for Microsoft Excel, TallyPrime, Manager.io, Infor SunSystems and QuickBooks
+- IT hardware, networking and support
 
 ## Getting started
 

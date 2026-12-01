@@ -8,7 +8,7 @@ const links = [
   {
     href: "/services",
     title: "Services",
-    description: "Web, mobile, business systems, 3D and IT support.",
+    description: "Web, mobile, desktop, business systems, 3D and software support.",
   },
   {
     href: "/apps",

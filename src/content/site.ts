@@ -2,9 +2,9 @@ export const site = {
   name: "Sammed Technologies",
   shortName: "Sammed",
   description:
-    "Sammed Technologies is a full-stack software development firm in Kumasi, Ghana. We build web platforms, mobile apps, Windows desktop tools and business systems with Next.js, Laravel, Flutter, SQL Server, MySQL and C# WinForms.",
+    "Sammed Technologies is a registered software company in Kumasi, Ghana. We build web, mobile, desktop and business systems, and service software including Excel, TallyPrime, Manager.io, Infor SunSystems and QuickBooks.",
   shortDescription:
-    "Full-stack software development from Kumasi, Ghana. Web, mobile, desktop and business systems built with Next.js, Laravel, Flutter, SQL Server, MySQL and C# WinForms.",
+    "Registered software company in Kumasi, Ghana. Web, mobile, desktop and business systems, plus software servicing for Excel, TallyPrime, Manager.io, Infor SunSystems and QuickBooks.",
   url: "https://sammedtech.com",
   email: "sammedtechnologies@gmail.com",
   phone: "+233 50 991 2357",

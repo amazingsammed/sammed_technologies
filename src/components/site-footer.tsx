@@ -24,9 +24,13 @@ export function SiteFooter() {
           <div>
             <Logo light />
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/55">
-              A full-stack software studio in Kumasi, building web platforms,
+              A registered software company in Kumasi, building web platforms,
               mobile apps, desktop tools, business systems and 3D visuals for
               organisations in Ghana and beyond.
+            </p>
+            <p className="mt-3 max-w-xs text-xs leading-relaxed text-white/45">
+              Software servicing for Excel, TallyPrime, Manager.io, Infor
+              SunSystems and QuickBooks.
             </p>
             <div className="mt-6 flex flex-col gap-3 text-sm text-white/60">
               <a
@@ -165,7 +169,7 @@ export function SiteFooter() {
           </p>
           <p className="inline-flex items-center gap-2">
             <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-            Built in Kumasi, Ghana
+            Registered software company in Ghana
           </p>
         </div>
       </Container>
