@@ -44,24 +44,29 @@ export function ServicesSection() {
             </Reveal>
           ))}
 
-          <Reveal delay={300} className="h-full">
-            <div className="relative flex h-full flex-col overflow-hidden rounded-3xl bg-ink p-7 text-white">
+          <Reveal
+            delay={300}
+            className="sm:col-span-2 lg:col-span-3"
+          >
+            <div className="relative overflow-hidden rounded-3xl bg-ink p-7 text-white sm:p-8">
               <div className="pointer-events-none absolute inset-0 grid-lines opacity-60" />
               <div className="pointer-events-none absolute -right-16 -top-16 h-40 w-40 rounded-full bg-brand-500/30 blur-3xl" />
-              <div className="relative">
-                <Badge tone="dark">Not sure where to start?</Badge>
-                <h3 className="mt-5 text-xl font-semibold leading-snug">
-                  Tell us the problem. We&apos;ll help you scope it.
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-white/55">
-                  A short call to understand your users, constraints and the
-                  fastest useful version of your idea.
-                </p>
+              <div className="relative flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+                <div className="max-w-2xl">
+                  <Badge tone="dark">Not sure where to start?</Badge>
+                  <h3 className="mt-4 text-xl font-semibold leading-snug sm:text-2xl">
+                    Tell us the problem. We&apos;ll help you scope it.
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-white/55">
+                    A short call to understand your users, constraints and the
+                    fastest useful version of your idea.
+                  </p>
+                </div>
                 <ButtonLink
                   href="/contact"
                   variant="accent"
                   size="sm"
-                  className="mt-8 w-fit"
+                  className="w-fit shrink-0"
                 >
                   Book a call
                   <ArrowRight />

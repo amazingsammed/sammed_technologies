@@ -72,10 +72,10 @@ export function AboutTeaser() {
               description="Sammed Technologies started in Kumasi in 2023 with a simple goal: build software that is useful, dependable and priced for the businesses around us — not just for companies with big budgets."
             />
             <p className="mt-5 text-sm leading-relaxed text-ink/60">
-              Today we work across web platforms, mobile apps, business systems
-              and visual production. Our own apps are used by students, shop
-              owners and professionals across Ghana, and we bring the same
-              long-term thinking to every client project.
+              Today we work across web platforms, mobile apps, desktop tools,
+              business systems and visual production. Our own apps are used by
+              students, shop owners and professionals across Ghana, and we bring
+              the same long-term thinking to every client project.
             </p>
 
             <ul className="mt-6 space-y-3">

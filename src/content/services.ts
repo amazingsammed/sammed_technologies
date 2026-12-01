@@ -1,4 +1,10 @@
-export type ServiceAccent = "blue" | "violet" | "emerald" | "amber" | "rose";
+export type ServiceAccent =
+  | "blue"
+  | "violet"
+  | "emerald"
+  | "amber"
+  | "rose"
+  | "cyan";
 
 export type ServiceItem = {
   slug: string;
@@ -7,7 +13,7 @@ export type ServiceItem = {
   eyebrow: string;
   summary: string;
   description: string;
-  icon: "code" | "smartphone" | "database" | "cube" | "wrench";
+  icon: "code" | "smartphone" | "database" | "cube" | "wrench" | "monitor";
   accent: ServiceAccent;
   bullets: string[];
   deliverables: string[];
@@ -23,13 +29,14 @@ export const services: ServiceItem[] = [
     shortTitle: "Web & Software",
     eyebrow: "Web platforms",
     summary:
-      "Fast, responsive websites and web platforms built on modern JavaScript.",
+      "Fast, responsive websites and web platforms built with Next.js, Laravel and modern JavaScript.",
     description:
       "From marketing sites to dashboards and internal tools, we design and build web software that is fast, accessible and easy to maintain. Every build ships with clean structure, sensible content editing and analytics, so you can see what is working and change it without calling a developer.",
     icon: "code",
     accent: "blue",
     bullets: [
       "Marketing sites and landing pages",
+      "Laravel and PHP applications",
       "Dashboards and internal portals",
       "REST APIs and integrations",
       "SEO, speed and accessibility",
@@ -43,11 +50,11 @@ export const services: ServiceItem[] = [
     ],
     stack: [
       "Next.js",
+      "Laravel",
       "React",
       "TypeScript",
       "Node.js",
       "Tailwind CSS",
-      "PostgreSQL",
     ],
     outcomes: [
       "A site that loads quickly on Ghanaian mobile networks",
@@ -66,13 +73,13 @@ export const services: ServiceItem[] = [
     shortTitle: "Mobile Apps",
     eyebrow: "Android & cross-platform",
     summary:
-      "Android apps designed for real devices, real networks and real users.",
+      "Android and iOS apps built with Flutter for real devices and real networks.",
     description:
-      "We build and publish Android apps end to end — from concept and interface design to Play Store release and updates. Our own apps have reached more than 250,000 downloads, so we know what it takes to ship a product and keep supporting it after launch.",
+      "We build and publish cross-platform apps with Flutter — from concept and interface design to Play Store release and updates. Our own apps have reached more than 250,000 downloads, so we know what it takes to ship a product and keep supporting it after launch.",
     icon: "smartphone",
     accent: "violet",
     bullets: [
-      "Android and cross-platform builds",
+      "Flutter for Android and iOS",
       "Offline-first data design",
       "Play Store publishing",
       "Updates and long-term support",
@@ -104,19 +111,63 @@ export const services: ServiceItem[] = [
     ],
   },
   {
+    slug: "desktop-application-development",
+    title: "Desktop Application Development",
+    shortTitle: "Desktop Apps",
+    eyebrow: "Windows desktop",
+    summary:
+      "Windows desktop applications built with C# and WinForms in Visual Studio.",
+    description:
+      "We build dependable Windows desktop tools for offices, shops and field teams — from data entry and inventory systems to reporting tools that run on the machines your staff already use. We use C# and WinForms in Visual Studio, with SQL Server or MySQL underneath.",
+    icon: "monitor",
+    accent: "cyan",
+    bullets: [
+      "Windows desktop applications",
+      "C# and WinForms in Visual Studio",
+      "SQL Server and MySQL data",
+      "Offline-friendly office tools",
+    ],
+    deliverables: [
+      "Process mapping",
+      "Desktop interface design",
+      "C# and WinForms build",
+      "Database integration",
+      "Installer and handover",
+    ],
+    stack: [
+      "C#",
+      "WinForms",
+      "Visual Studio",
+      "SQL Server",
+      "MySQL",
+      ".NET",
+    ],
+    outcomes: [
+      "A desktop tool staff can run without a browser",
+      "Data stored in a database you control",
+      "An installer and documentation for handover",
+    ],
+    idealFor: [
+      "Offices replacing Excel-based processes",
+      "Shops with a fixed counter machine",
+      "Teams that need offline desktop tools",
+    ],
+  },
+  {
     slug: "database-and-business-systems",
     title: "Database & Business Systems",
     shortTitle: "Business Systems",
     eyebrow: "Operations",
     summary:
-      "Inventory, sales and reporting tools that replace spreadsheets and guesswork.",
+      "Inventory, sales and reporting tools built on SQL Server, MySQL and modern web technology.",
     description:
-      "We design databases and business applications that keep stock, sales, customers and reporting in one place. Built for shop floors and back offices, with roles and permissions so the right people see the right data — and reports that help you make decisions instead of hunting for numbers.",
+      "We design databases and business applications that keep stock, sales, customers and reporting in one place — on the web or on a desktop. Built for shop floors and back offices, with roles and permissions so the right people see the right data, and reports that help you make decisions instead of hunting for numbers.",
     icon: "database",
     accent: "emerald",
     bullets: [
       "Inventory and sales systems",
       "Customer and supplier records",
+      "SQL Server and MySQL databases",
       "Reports and analytics",
       "Roles and permissions",
     ],
@@ -128,10 +179,10 @@ export const services: ServiceItem[] = [
       "Training and documentation",
     ],
     stack: [
-      "PostgreSQL",
+      "SQL Server",
       "MySQL",
+      "PostgreSQL",
       "Node.js",
-      "Prisma",
       "React",
       "Power BI",
     ],
@@ -258,5 +309,12 @@ export const serviceAccents: Record<
     ring: "ring-rose-500/20",
     bar: "bg-rose-500",
     soft: "bg-rose-50",
+  },
+  cyan: {
+    tile: "bg-cyan-500/12",
+    text: "text-cyan-700",
+    ring: "ring-cyan-500/20",
+    bar: "bg-cyan-500",
+    soft: "bg-cyan-50",
   },
 };

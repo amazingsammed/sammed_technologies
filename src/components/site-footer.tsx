@@ -25,8 +25,8 @@ export function SiteFooter() {
             <Logo light />
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/55">
               A full-stack software studio in Kumasi, building web platforms,
-              mobile apps, business systems and 3D visuals for organisations in
-              Ghana and beyond.
+              mobile apps, desktop tools, business systems and 3D visuals for
+              organisations in Ghana and beyond.
             </p>
             <div className="mt-6 flex flex-col gap-3 text-sm text-white/60">
               <a

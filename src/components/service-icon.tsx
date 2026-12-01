@@ -2,6 +2,7 @@ import {
   Boxes,
   Code2,
   Database,
+  Monitor,
   Smartphone,
   Wrench,
   type LucideIcon,
@@ -13,6 +14,7 @@ const icons: Record<string, LucideIcon> = {
   database: Database,
   cube: Boxes,
   wrench: Wrench,
+  monitor: Monitor,
 };
 
 export function ServiceIcon({

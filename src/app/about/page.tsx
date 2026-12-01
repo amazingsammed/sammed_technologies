@@ -23,7 +23,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = pageMetadata({
   title: "About",
   description:
-    "Sammed Technologies is a full-stack software studio in Pankrono, Kumasi. Founded in 2023, we build web platforms, mobile apps and business systems for Ghana and beyond.",
+    "Sammed Technologies is a full-stack software studio in Pankrono, Kumasi. Founded in 2023, we build web platforms, mobile apps, desktop tools and business systems for Ghana and beyond.",
   path: "/about",
 });
 
@@ -72,7 +72,7 @@ export default function AboutPage() {
             { value: "2023", label: "Founded" },
             { value: "6", label: "Apps on Google Play" },
             { value: "250K+", label: "App downloads" },
-            { value: "5", label: "Service areas" },
+            { value: String(services.length), label: "Service areas" },
           ].map((stat) => (
             <div
               key={stat.label}
@@ -100,11 +100,11 @@ export default function AboutPage() {
               />
               <div className="mt-6 space-y-4 text-base leading-relaxed text-ink/65">
                 <p>
-                  Since then we have shipped web platforms, business systems and
-                  mobile apps — including {apps.length} titles on Google Play
-                  with more than 250,000 downloads. Some of our products help
-                  students prepare for exams; others help shop owners keep track
-                  of stock, sales and credit.
+                  Since then we have shipped web platforms, business systems,
+                  mobile apps and desktop tools — including {apps.length} titles
+                  on Google Play with more than 250,000 downloads. Some of our
+                  products help students prepare for exams; others help shop
+                  owners keep track of stock, sales and credit.
                 </p>
                 <p>
                   We are deliberately small. The person who scopes your project

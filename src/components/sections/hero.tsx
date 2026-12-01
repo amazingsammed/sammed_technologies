@@ -29,8 +29,8 @@ export function Hero() {
 
             <p className="mt-6 max-w-xl text-base leading-relaxed text-white/60 sm:text-lg">
               Sammed Technologies is a full-stack software firm building web
-              platforms, mobile apps and business systems — with six apps live
-              on Google Play and 250,000+ downloads.
+              platforms, mobile apps, desktop tools and business systems — with
+              six apps live on Google Play and 250,000+ downloads.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -53,6 +53,7 @@ export function Hero() {
               {[
                 "Web & software",
                 "Mobile apps",
+                "Desktop apps",
                 "Business systems",
                 "3D & design",
               ].map((item) => (

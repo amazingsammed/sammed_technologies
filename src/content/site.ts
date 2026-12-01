@@ -2,10 +2,10 @@ export const site = {
   name: "Sammed Technologies",
   shortName: "Sammed",
   description:
-    "Sammed Technologies is a full-stack software development firm in Kumasi, Ghana. We build web platforms, mobile apps, business systems and 3D visuals for organisations in Ghana and beyond.",
+    "Sammed Technologies is a full-stack software development firm in Kumasi, Ghana. We build web platforms, mobile apps, Windows desktop tools and business systems with Next.js, Laravel, Flutter, SQL Server, MySQL and C# WinForms.",
   shortDescription:
-    "Full-stack software development from Kumasi, Ghana. Web platforms, mobile apps, business systems and 3D visuals.",
-  url: "https://sammedtechnologies.com",
+    "Full-stack software development from Kumasi, Ghana. Web, mobile, desktop and business systems built with Next.js, Laravel, Flutter, SQL Server, MySQL and C# WinForms.",
+  url: "https://sammedtech.com",
   email: "sammedtechnologies@gmail.com",
   phone: "+233 50 991 2357",
   phoneHref: "tel:+233509912357",

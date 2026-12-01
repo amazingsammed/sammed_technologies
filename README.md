@@ -48,6 +48,7 @@ All copy and data live in `src/content/`:
 - `site.ts` — company details, nav, stats, contact helpers
 - `apps.ts` — the Google Play apps, icons, screenshots and download figures
 - `services.ts` — service descriptions, deliverables, tools and outcomes
+- `technologies.ts` — framework cards used in the homepage toolkit section
 - `work.ts` — case studies used on `/work`
 
 App icons and screenshots are stored in `public/apps/`. Replace them there and
@@ -68,7 +69,7 @@ update the paths in `apps.ts` if the listings change.
 - `app/sitemap.ts` and `app/robots.ts`
 - JSON-LD for the organisation, website, services and mobile applications
 
-Set the production domain in `src/content/site.ts` (`site.url`) if it changes.
+The production domain is **https://sammedtech.com**, set in `src/content/site.ts` (`site.url`).
 
 ## Deployment
 
@@ -77,6 +78,7 @@ Run `npm run build` and start with `npm run start`.
 
 ## Contact
 
+- Website: https://sammedtech.com
 - Email: sammedtechnologies@gmail.com
 - Phone / WhatsApp: +233 50 991 2357
 - Address: Daisy Street, Pankrono, Kumasi, Ghana
