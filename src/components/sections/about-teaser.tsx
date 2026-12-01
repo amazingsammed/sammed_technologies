@@ -35,7 +35,7 @@ export function AboutTeaser() {
                     <div className="absolute h-[19rem] w-[19rem] rounded-full border border-white/5" />
                     <div className="grid h-36 w-36 place-items-center rounded-[2.25rem] bg-white p-4 shadow-2xl">
                       <Image
-                        src="/logo.png"
+                        src="/wolf-mark.png"
                         alt="Sammed Technologies logo"
                         width={96}
                         height={96}

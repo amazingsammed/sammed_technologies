@@ -79,8 +79,8 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: [{ url: "/logo.png", type: "image/png" }],
-    apple: "/logo.png",
+    icon: [{ url: "/wolf-icon.png", type: "image/png" }],
+    apple: "/wolf-icon.png",
   },
 };
 
@@ -98,7 +98,7 @@ const jsonLd = {
       "@id": `${site.url}/#organization`,
       name: site.name,
       url: site.url,
-      logo: `${site.url}/logo.png`,
+      logo: `${site.url}/wolf-icon.png`,
       email: site.email,
       telephone: "+233509912357",
       foundingDate: "2023",

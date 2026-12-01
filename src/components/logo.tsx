@@ -15,13 +15,13 @@ export function Logo({
       className={cn("group inline-flex items-center gap-3", className)}
       aria-label="Sammed Technologies — home"
     >
-      <span className="relative grid h-11 w-11 shrink-0 place-items-center overflow-hidden rounded-2xl bg-white shadow-[0_0_0_1px_rgba(7,11,31,0.08)]">
+      <span className="relative grid h-12 w-12 shrink-0 place-items-center overflow-hidden rounded-2xl bg-white p-1 shadow-[0_0_0_1px_rgba(7,11,31,0.08)]">
         <Image
-          src="/logo.png"
+          src="/wolf-mark.png"
           alt=""
-          width={44}
-          height={44}
-          className="h-10 w-10 object-contain"
+          width={48}
+          height={48}
+          className="h-full w-full object-contain"
           priority
         />
       </span>

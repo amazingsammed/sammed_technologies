@@ -53,6 +53,14 @@ All copy and data live in `src/content/`:
 App icons and screenshots are stored in `public/apps/`. Replace them there and
 update the paths in `apps.ts` if the listings change.
 
+## Brand assets
+
+- `public/samtech_logo.png` — full wolf lockup with wordmark and tagline
+- `public/wolf-mark.png` — square wolf mark used in the header, footer and about card
+- `public/wolf-icon.png` — favicon / app icon
+- `public/og.png` — 1200×630 social preview image
+
+
 ## SEO
 
 - Per-page metadata and canonicals via `src/lib/metadata.ts`
