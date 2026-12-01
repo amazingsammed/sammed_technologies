@@ -93,3 +93,4 @@ Run `npm run build` and start with `npm run start`.
 - Email: sammedtechnologies@gmail.com
 - Phone / WhatsApp: +233 50 991 2357
 - Address: Daisy Street, Pankrono, Kumasi, Ghana
+- Founder LinkedIn: https://www.linkedin.com/in/sammed-twumasi-71a742270/

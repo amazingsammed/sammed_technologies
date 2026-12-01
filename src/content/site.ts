@@ -6,6 +6,8 @@ export const site = {
   shortDescription:
     "Registered software company in Kumasi, Ghana. Web, mobile, desktop and business systems, plus software servicing for Excel, TallyPrime, Manager.io, Infor SunSystems and QuickBooks.",
   url: "https://sammedtech.com",
+  founderLinkedin:
+    "https://www.linkedin.com/in/sammed-twumasi-71a742270/",
   email: "sammedtechnologies@gmail.com",
   phone: "+233 50 991 2357",
   phoneHref: "tel:+233509912357",

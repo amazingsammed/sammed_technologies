@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import { ButtonLink } from "@/components/button";
 import { Container } from "@/components/container";
+import { LinkedinIcon } from "@/components/linkedin-icon";
 import { PageHero } from "@/components/page-hero";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
@@ -265,16 +266,26 @@ export default function AboutPage() {
                 If you work with Sammed Technologies, you will speak to the
                 people building the product. That is deliberate.
               </p>
-              <ButtonLink
-                href={site.playStoreUrl}
-                external
-                variant="outline"
-                size="sm"
-                className="mt-6"
-              >
-                See the apps
-                <ArrowRight />
-              </ButtonLink>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <ButtonLink
+                  href={site.playStoreUrl}
+                  external
+                  variant="outline"
+                  size="sm"
+                >
+                  See the apps
+                  <ArrowRight />
+                </ButtonLink>
+                <ButtonLink
+                  href={site.founderLinkedin}
+                  external
+                  variant="outline"
+                  size="sm"
+                >
+                  <LinkedinIcon />
+                  Connect on LinkedIn
+                </ButtonLink>
+              </div>
             </div>
           </div>
         </Container>

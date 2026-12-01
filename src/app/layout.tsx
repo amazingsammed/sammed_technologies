@@ -103,6 +103,12 @@ const jsonLd = {
       email: site.email,
       telephone: "+233509912357",
       foundingDate: "2023",
+      founder: {
+        "@type": "Person",
+        name: "Sammed Twumasi",
+        jobTitle: "Founder & Full-stack Developer",
+        sameAs: [site.founderLinkedin],
+      },
       description: site.shortDescription,
       address: {
         "@type": "PostalAddress",

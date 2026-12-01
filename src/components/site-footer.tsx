@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowUpRight, Mail, MapPin, Phone, Play } from "lucide-react";
 import { AppIcon } from "@/components/app-icon";
 import { Container } from "@/components/container";
+import { LinkedinIcon } from "@/components/linkedin-icon";
 import { Logo } from "@/components/logo";
 import { apps } from "@/content/apps";
 import { services } from "@/content/services";
@@ -51,6 +52,15 @@ export function SiteFooter() {
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
                 {site.address}
               </span>
+              <a
+                href={site.founderLinkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 transition-colors hover:text-white"
+              >
+                <LinkedinIcon className="h-4 w-4 text-accent" />
+                Founder on LinkedIn
+              </a>
             </div>
           </div>
 
