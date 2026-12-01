@@ -1,0 +1,262 @@
+export type ServiceAccent = "blue" | "violet" | "emerald" | "amber" | "rose";
+
+export type ServiceItem = {
+  slug: string;
+  title: string;
+  shortTitle: string;
+  eyebrow: string;
+  summary: string;
+  description: string;
+  icon: "code" | "smartphone" | "database" | "cube" | "wrench";
+  accent: ServiceAccent;
+  bullets: string[];
+  deliverables: string[];
+  stack: string[];
+  outcomes: string[];
+  idealFor: string[];
+};
+
+export const services: ServiceItem[] = [
+  {
+    slug: "web-and-software-development",
+    title: "Web & Software Development",
+    shortTitle: "Web & Software",
+    eyebrow: "Web platforms",
+    summary:
+      "Fast, responsive websites and web platforms built on modern JavaScript.",
+    description:
+      "From marketing sites to dashboards and internal tools, we design and build web software that is fast, accessible and easy to maintain. Every build ships with clean structure, sensible content editing and analytics, so you can see what is working and change it without calling a developer.",
+    icon: "code",
+    accent: "blue",
+    bullets: [
+      "Marketing sites and landing pages",
+      "Dashboards and internal portals",
+      "REST APIs and integrations",
+      "SEO, speed and accessibility",
+    ],
+    deliverables: [
+      "Discovery and scope",
+      "Interface design",
+      "Front-end and back-end build",
+      "API and third-party integrations",
+      "Deployment and handover",
+    ],
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Tailwind CSS",
+      "PostgreSQL",
+    ],
+    outcomes: [
+      "A site that loads quickly on Ghanaian mobile networks",
+      "A dashboard your team can use without training",
+      "Content you can update without a developer",
+    ],
+    idealFor: [
+      "Businesses replacing an outdated website",
+      "Teams that need a customer or staff portal",
+      "Founders launching a new product",
+    ],
+  },
+  {
+    slug: "mobile-app-development",
+    title: "Mobile App Development",
+    shortTitle: "Mobile Apps",
+    eyebrow: "Android & cross-platform",
+    summary:
+      "Android apps designed for real devices, real networks and real users.",
+    description:
+      "We build and publish Android apps end to end — from concept and interface design to Play Store release and updates. Our own apps have reached more than 250,000 downloads, so we know what it takes to ship a product and keep supporting it after launch.",
+    icon: "smartphone",
+    accent: "violet",
+    bullets: [
+      "Android and cross-platform builds",
+      "Offline-first data design",
+      "Play Store publishing",
+      "Updates and long-term support",
+    ],
+    deliverables: [
+      "Product definition",
+      "UI and UX design",
+      "App build and testing",
+      "Play Store listing and release",
+      "Post-launch updates",
+    ],
+    stack: [
+      "Flutter",
+      "React Native",
+      "Kotlin",
+      "Firebase",
+      "REST APIs",
+      "SQLite",
+    ],
+    outcomes: [
+      "An app that still works when the network drops",
+      "A listing that is ready for the Play Store",
+      "A support plan for fixes and new features",
+    ],
+    idealFor: [
+      "Businesses taking a service mobile",
+      "Founders validating a consumer app",
+      "Organisations replacing paper processes",
+    ],
+  },
+  {
+    slug: "database-and-business-systems",
+    title: "Database & Business Systems",
+    shortTitle: "Business Systems",
+    eyebrow: "Operations",
+    summary:
+      "Inventory, sales and reporting tools that replace spreadsheets and guesswork.",
+    description:
+      "We design databases and business applications that keep stock, sales, customers and reporting in one place. Built for shop floors and back offices, with roles and permissions so the right people see the right data — and reports that help you make decisions instead of hunting for numbers.",
+    icon: "database",
+    accent: "emerald",
+    bullets: [
+      "Inventory and sales systems",
+      "Customer and supplier records",
+      "Reports and analytics",
+      "Roles and permissions",
+    ],
+    deliverables: [
+      "Process mapping",
+      "Data model and database design",
+      "System build",
+      "Data migration",
+      "Training and documentation",
+    ],
+    stack: [
+      "PostgreSQL",
+      "MySQL",
+      "Node.js",
+      "Prisma",
+      "React",
+      "Power BI",
+    ],
+    outcomes: [
+      "Stock levels you can trust",
+      "Sales and credit records in one place",
+      "Reports ready when you need them",
+    ],
+    idealFor: [
+      "Shops and distributors",
+      "Schools and training centres",
+      "Small teams running on spreadsheets",
+    ],
+  },
+  {
+    slug: "3d-animation-and-graphics",
+    title: "3D Animation & Graphics",
+    shortTitle: "3D & Graphics",
+    eyebrow: "Visual production",
+    summary:
+      "Product visuals, motion and brand assets that make your work memorable.",
+    description:
+      "From 3D product animation to posters and social media graphics, our design team helps businesses present their work clearly and professionally. We handle the full pipeline — modelling, lighting, rendering and final delivery — so you get assets that are ready for the web, print and social.",
+    icon: "cube",
+    accent: "amber",
+    bullets: [
+      "3D modelling and rendering",
+      "Product and explainer animation",
+      "Posters, flyers and social assets",
+      "Brand and campaign visuals",
+    ],
+    deliverables: [
+      "Concept and storyboard",
+      "3D modelling",
+      "Lighting and animation",
+      "Rendering",
+      "Final delivery in required formats",
+    ],
+    stack: ["Blender", "Photoshop", "Illustrator", "After Effects"],
+    outcomes: [
+      "Product visuals that look consistent across channels",
+      "Short animations that explain what you do",
+      "Campaign assets delivered on schedule",
+    ],
+    idealFor: [
+      "Businesses launching a product",
+      "Brands that need campaign visuals",
+      "Teams presenting to clients or investors",
+    ],
+  },
+  {
+    slug: "hardware-and-it-support",
+    title: "Hardware & IT Support",
+    shortTitle: "IT Support",
+    eyebrow: "Setup & support",
+    summary:
+      "Practical IT setup and support for offices, schools and shops.",
+    description:
+      "We help teams choose, set up and maintain the hardware and systems they rely on every day — from workstations and networking to software installation, backups and troubleshooting. The goal is simple: equipment that works, data that is safe, and someone to call when it does not.",
+    icon: "wrench",
+    accent: "rose",
+    bullets: [
+      "Hardware procurement advice",
+      "Network and workstation setup",
+      "Software installation",
+      "Maintenance and backups",
+    ],
+    deliverables: [
+      "Needs assessment",
+      "Procurement advice",
+      "Setup and configuration",
+      "Documentation",
+      "Support plan",
+    ],
+    stack: ["Windows", "Linux", "Networking", "Backup systems"],
+    outcomes: [
+      "A reliable office network",
+      "Machines configured for the work your team does",
+      "A clear plan for backups and repairs",
+    ],
+    idealFor: [
+      "Offices setting up or expanding",
+      "Schools and computer labs",
+      "Shops that need a dependable point of sale setup",
+    ],
+  },
+];
+
+export const serviceAccents: Record<
+  ServiceAccent,
+  { tile: string; text: string; ring: string; bar: string; soft: string }
+> = {
+  blue: {
+    tile: "bg-brand-500/12",
+    text: "text-brand-600",
+    ring: "ring-brand-500/20",
+    bar: "bg-brand-500",
+    soft: "bg-brand-50",
+  },
+  violet: {
+    tile: "bg-violet-500/12",
+    text: "text-violet-700",
+    ring: "ring-violet-500/20",
+    bar: "bg-violet-500",
+    soft: "bg-violet-50",
+  },
+  emerald: {
+    tile: "bg-emerald-500/12",
+    text: "text-emerald-700",
+    ring: "ring-emerald-500/20",
+    bar: "bg-emerald-500",
+    soft: "bg-emerald-50",
+  },
+  amber: {
+    tile: "bg-amber-500/15",
+    text: "text-amber-700",
+    ring: "ring-amber-500/20",
+    bar: "bg-amber-500",
+    soft: "bg-amber-50",
+  },
+  rose: {
+    tile: "bg-rose-500/12",
+    text: "text-rose-700",
+    ring: "ring-rose-500/20",
+    bar: "bg-rose-500",
+    soft: "bg-rose-50",
+  },
+};

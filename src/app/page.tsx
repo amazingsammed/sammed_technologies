@@ -1,25 +1,23 @@
-import Header from "@/app/_component/header";
-import About from "@/app/_component/about";
-import HomePage from "@/app/_component/home";
-import Services from "@/app/_component/services";
-import Allothers from "@/app/_component/allothers";
-import Portfolio from "@/app/_component/portfolio";
-import Clients from "@/app/_component/clients";
-import Myfooter from "@/app/_component/myfooter";
-import Ourteam from "@/app/_component/ourteam";
+import { AboutTeaser } from "@/components/sections/about-teaser";
+import { CtaSection } from "@/components/sections/cta-section";
+import { FeaturedAppsSection } from "@/components/sections/featured-apps";
+import { Hero } from "@/components/sections/hero";
+import { ProcessSection } from "@/components/sections/process-section";
+import { ProofStrip } from "@/components/sections/proof-strip";
+import { ServicesSection } from "@/components/sections/services-section";
+import { WorkSection } from "@/components/sections/work-section";
 
-export default function Home() {
+export default function HomePage() {
   return (
-   <div >
-     <Header/>
-       <HomePage/>
-       <About/>
-       <Services/>
-       <Portfolio/>
-       <Clients/>
-       <Ourteam/>
-       <Allothers/>
-       <Myfooter/>
-   </div>
-      );
+    <>
+      <Hero />
+      <ProofStrip />
+      <ServicesSection />
+      <FeaturedAppsSection />
+      <WorkSection />
+      <ProcessSection />
+      <AboutTeaser />
+      <CtaSection />
+    </>
+  );
 }
