@@ -61,6 +61,7 @@ type ButtonLinkProps = {
   size?: Size;
   className?: string;
   external?: boolean;
+  onClick?: () => void;
   "aria-label"?: string;
 };
 
@@ -71,6 +72,7 @@ export function ButtonLink({
   size = "md",
   className,
   external = false,
+  onClick,
   ...rest
 }: ButtonLinkProps) {
   const classes = cn(base, variants[variant], sizes[size], className);
@@ -82,6 +84,7 @@ export function ButtonLink({
         target="_blank"
         rel="noopener noreferrer"
         className={classes}
+        onClick={onClick}
         aria-label={rest["aria-label"]}
       >
         {children}
@@ -95,14 +98,24 @@ export function ButtonLink({
     href.startsWith("#")
   ) {
     return (
-      <a href={href} className={classes} aria-label={rest["aria-label"]}>
+      <a
+        href={href}
+        className={classes}
+        onClick={onClick}
+        aria-label={rest["aria-label"]}
+      >
         {children}
       </a>
     );
   }
 
   return (
-    <Link href={href} className={classes} aria-label={rest["aria-label"]}>
+    <Link
+      href={href}
+      className={classes}
+      onClick={onClick}
+      aria-label={rest["aria-label"]}
+    >
       {children}
     </Link>
   );

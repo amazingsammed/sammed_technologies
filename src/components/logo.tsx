@@ -5,15 +5,18 @@ import { cn } from "@/lib/utils";
 export function Logo({
   light = false,
   className,
+  onClick,
 }: {
   light?: boolean;
   className?: string;
+  onClick?: () => void;
 }) {
   return (
     <Link
       href="/"
       className={cn("group inline-flex items-center gap-3", className)}
       aria-label="Sammed Technologies — home"
+      onClick={onClick}
     >
       <span className="relative grid h-11 w-11 shrink-0 place-items-center overflow-hidden rounded-2xl bg-white shadow-[0_0_0_1px_rgba(7,11,31,0.08)]">
         <Image

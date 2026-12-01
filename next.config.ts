@@ -2,6 +2,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  experimental: {
+    agentUpgrade: "latest",
+  },
   images: {
     formats: ["image/avif", "image/webp"],
   },

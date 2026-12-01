@@ -23,8 +23,10 @@ export function SiteHeader() {
   }, []);
 
   useEffect(() => {
-    setOpen(false);
-  }, [pathname]);
+    const onPopState = () => setOpen(false);
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, []);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -64,7 +66,7 @@ export function SiteHeader() {
     >
       <Container>
         <div className="flex h-[4.5rem] items-center justify-between gap-4">
-          <Logo light />
+          <Logo light onClick={() => setOpen(false)} />
 
           <nav
             className="hidden items-center gap-1 lg:flex"
@@ -140,6 +142,7 @@ export function SiteHeader() {
                     key={item.href}
                     href={item.href}
                     aria-current={active ? "page" : undefined}
+                    onClick={() => setOpen(false)}
                     className={cn(
                       "flex items-center justify-between border-b border-white/5 py-4 text-lg font-medium",
                       active ? "text-accent" : "text-white/75",
@@ -153,7 +156,11 @@ export function SiteHeader() {
             </nav>
 
             <div className="mt-6 grid gap-3">
-              <ButtonLink href="/contact" variant="accent">
+              <ButtonLink
+                href="/contact"
+                variant="accent"
+                onClick={() => setOpen(false)}
+              >
                 Start a project
                 <ArrowRight />
               </ButtonLink>
@@ -161,18 +168,24 @@ export function SiteHeader() {
                 href={site.playStoreUrl}
                 variant="outlineLight"
                 external
+                onClick={() => setOpen(false)}
               >
                 Apps on Google Play
               </ButtonLink>
             </div>
 
             <div className="mt-6 flex flex-col gap-1 text-sm text-white/50">
-              <a href={site.phoneHref} className="hover:text-white">
+              <a
+                href={site.phoneHref}
+                className="hover:text-white"
+                onClick={() => setOpen(false)}
+              >
                 {site.phone}
               </a>
               <a
                 href={`mailto:${site.email}`}
                 className="hover:text-white"
+                onClick={() => setOpen(false)}
               >
                 {site.email}
               </a>
