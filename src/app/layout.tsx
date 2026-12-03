@@ -5,6 +5,7 @@ import Script from "next/script";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { site } from "@/content/site";
+import { Analytics } from "@vercel/analytics/next"
 import "./globals.css";
 
 const defaultTitle =
@@ -209,6 +210,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
+      <Analytics/>
       </body>
     </html>
   );
