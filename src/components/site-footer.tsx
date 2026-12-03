@@ -26,7 +26,7 @@ export function SiteFooter() {
           <div>
             <Logo light />
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/55">
-              A registered software company in Kumasi, building web platforms,
+              A software development company in Kumasi, building web platforms,
               mobile apps, desktop tools, business systems and 3D visuals for
               organisations in Ghana and beyond.
             </p>
@@ -80,6 +80,14 @@ export function SiteFooter() {
             <ul className="mt-5 space-y-3 text-sm">
               <li>
                 <Link
+                  href="/products"
+                  className="text-white/65 transition-colors hover:text-white"
+                >
+                  Products
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/about"
                   className="text-white/65 transition-colors hover:text-white"
                 >
@@ -130,6 +138,14 @@ export function SiteFooter() {
                   className="text-white/65 transition-colors hover:text-white"
                 >
                   Contact
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/software-development-kumasi"
+                  className="text-white/65 transition-colors hover:text-white"
+                >
+                  Software in Kumasi
                 </Link>
               </li>
               <li>

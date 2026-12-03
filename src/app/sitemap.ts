@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { products } from "@/content/products";
 import { services } from "@/content/services";
 import { site } from "@/content/site";
 
@@ -17,6 +18,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified,
       changeFrequency: "monthly",
       priority: 0.9,
+    },
+    {
+      url: `${site.url}/products`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    ...products.map((product) => ({
+      url: `${site.url}${product.detailPath}`,
+      lastModified,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    })),
+    {
+      url: `${site.url}/software-development-kumasi`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
     },
     {
       url: `${site.url}/apps`,

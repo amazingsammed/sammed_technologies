@@ -1,7 +1,7 @@
 # Sammed Technologies
 
 > Sammed Technologies (also written Sammed Technology, Sammed Tech or Sammedtech)
-> is a registered software company in Pankrono, Kumasi, Ghana, founded in 2023.
+> is a software development company in Pankrono, Kumasi, Ghana, founded in 2023.
 > It builds web platforms, mobile apps, Windows desktop tools and business
 > systems, and services business software including Microsoft Excel, TallyPrime,
 > Manager.io, Infor SunSystems and QuickBooks.
@@ -17,10 +17,12 @@ Founder LinkedIn: https://www.linkedin.com/in/sammed-twumasi-71a742270/
 ## Pages
 
 - [Home](https://sammedtech.com/): company overview, services and apps
-- [Services](https://sammedtech.com/services): web, mobile, desktop, business systems, 3D and IT/software support
+- [Services](https://sammedtech.com/services): custom software, web, mobile, desktop, business systems, 3D and IT/software support
 - [Apps](https://sammedtech.com/apps): six Android apps with 250,000+ downloads
-- [Mini POS](https://mpos.sammedtech.com/): full-stack point-of-sale, inventory and accounting workspace for businesses in Ghana, with a web workspace and a companion mobile POS app
-- [School Manager](https://school.sammedtech.com/): school administration workspace for primary and secondary schools — admissions, staff, classes, fees and receipts
+- [Products](https://sammedtech.com/products): Mini POS and School Manager
+- [Mini POS](https://sammedtech.com/products/mini-pos): POS, inventory and accounting software for Ghanaian businesses; the app is at https://mpos.sammedtech.com/
+- [School Manager](https://sammedtech.com/products/school-manager): school management system for primary and secondary schools in Ghana; the app is at https://school.sammedtech.com/
+- [Software development in Kumasi](https://sammedtech.com/software-development-kumasi): location, services and contact details
 - [Work](https://sammedtech.com/work): shipped products and case studies
 - [About](https://sammedtech.com/about): company story, registration and founder
 - [Contact](https://sammedtech.com/contact): project enquiries via WhatsApp or email

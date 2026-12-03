@@ -9,7 +9,7 @@ import { Analytics } from "@vercel/analytics/next"
 import "./globals.css";
 
 const defaultTitle =
-  "Sammed Technologies — Software development in Kumasi, Ghana";
+  "Software Development Company in Ghana | Sammed Technologies";
 
 // Search-engine ownership verification. Set these in the host's environment
 // variables once the domain is added to Google Search Console / Bing Webmaster
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     default: defaultTitle,
     template: "%s | Sammed Technologies",
   },
-  description: site.description,
+  description: site.seoDescription,
   applicationName: site.name,
   keywords: [
     "Sammed Technologies",
@@ -40,6 +40,16 @@ export const metadata: Metadata = {
     "sammedtech.com",
     "Sammed Technologies Ghana",
     "Sammed Technologies Kumasi",
+    "software development company in Ghana",
+    "custom software development in Ghana",
+    "mobile app development in Ghana",
+    "web application development Ghana",
+    "school management system Ghana",
+    "school fees management software Ghana",
+    "POS software Ghana",
+    "inventory management software Ghana",
+    "accounting software for small businesses Ghana",
+    "software developers in Kumasi",
     "software company Ghana",
     "software development Kumasi",
     "web development Ghana",
@@ -125,6 +135,7 @@ const jsonLd = {
         "@type": "Person",
         name: "Sammed Twumasi",
         jobTitle: "Founder & Full-stack Developer",
+        image: `${site.url}/founder-sammed-twumasi.jpg`,
         sameAs: [site.founderLinkedin],
       },
       description: site.shortDescription,

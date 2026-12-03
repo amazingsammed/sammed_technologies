@@ -25,11 +25,11 @@ export type ServiceItem = {
 export const services: ServiceItem[] = [
   {
     slug: "web-and-software-development",
-    title: "Web & Software Development",
+    title: "Web Application Development in Ghana",
     shortTitle: "Web & Software",
     eyebrow: "Web platforms",
     summary:
-      "Fast, responsive websites and web platforms built with Next.js, Laravel and modern JavaScript.",
+      "Web application development in Ghana — fast, responsive websites and web platforms built with Next.js, Laravel and modern JavaScript.",
     description:
       "From marketing sites to dashboards and internal tools, we design and build web software that is fast, accessible and easy to maintain. Every build ships with clean structure, sensible content editing and analytics, so you can see what is working and change it without calling a developer.",
     icon: "code",
@@ -68,12 +68,56 @@ export const services: ServiceItem[] = [
     ],
   },
   {
+    slug: "custom-software-development",
+    title: "Custom Software Development in Ghana",
+    shortTitle: "Custom Software",
+    eyebrow: "Built around your workflow",
+    summary:
+      "Custom software development in Ghana for internal tools, dashboards, integrations and workflows that off-the-shelf products do not fit.",
+    description:
+      "We build custom software for teams whose work does not fit a standard product — approval flows, field data collection, billing, reporting, stock and operations tools. We start with the process, design the smallest useful system, then build it with the database, integrations and permissions your team needs.",
+    icon: "code",
+    accent: "blue",
+    bullets: [
+      "Internal tools and staff portals",
+      "Workflow and approval systems",
+      "API and third-party integrations",
+      "Database design and migration",
+      "Dashboards and reporting",
+    ],
+    deliverables: [
+      "Process mapping",
+      "Data model and architecture",
+      "Interface design",
+      "Build and integration",
+      "Training and handover",
+    ],
+    stack: [
+      "Next.js",
+      "Laravel",
+      "Node.js",
+      "SQL Server",
+      "MySQL",
+      "REST APIs",
+    ],
+    outcomes: [
+      "A system that matches how your team works",
+      "Fewer spreadsheets and manual handoffs",
+      "Data you can report on without re-entry",
+    ],
+    idealFor: [
+      "Teams running critical work in spreadsheets",
+      "Organisations with a process no product covers",
+      "Businesses connecting existing systems",
+    ],
+  },
+  {
     slug: "mobile-app-development",
-    title: "Mobile App Development",
+    title: "Mobile App Development in Ghana",
     shortTitle: "Mobile Apps",
     eyebrow: "Android & cross-platform",
     summary:
-      "Android and iOS apps built with Flutter for real devices and real networks.",
+      "Mobile app development in Ghana for Android and iOS, built with Flutter for real devices and real networks.",
     description:
       "We build and publish cross-platform apps with Flutter — from concept and interface design to Play Store release and updates. Our own apps have reached more than 250,000 downloads, so we know what it takes to ship a product and keep supporting it after launch.",
     icon: "smartphone",
@@ -112,11 +156,11 @@ export const services: ServiceItem[] = [
   },
   {
     slug: "desktop-application-development",
-    title: "Desktop Application Development",
+    title: "Desktop Application Development in Ghana",
     shortTitle: "Desktop Apps",
     eyebrow: "Windows desktop",
     summary:
-      "Windows desktop applications built with C# and WinForms in Visual Studio.",
+      "Windows desktop applications built in Ghana with C# and WinForms in Visual Studio.",
     description:
       "We build dependable Windows desktop tools for offices, shops and field teams — from data entry and inventory systems to reporting tools that run on the machines your staff already use. We use C# and WinForms in Visual Studio, with SQL Server or MySQL underneath.",
     icon: "monitor",
@@ -155,11 +199,11 @@ export const services: ServiceItem[] = [
   },
   {
     slug: "database-and-business-systems",
-    title: "Database & Business Systems",
+    title: "Database & Business Systems in Ghana",
     shortTitle: "Business Systems",
     eyebrow: "Operations",
     summary:
-      "Inventory, sales and reporting tools built on SQL Server, MySQL and modern web technology.",
+      "Inventory, sales and reporting tools built in Ghana on SQL Server, MySQL and modern web technology.",
     description:
       "We design databases and business applications that keep stock, sales, customers and reporting in one place — on the web or on a desktop. Built for shop floors and back offices, with roles and permissions so the right people see the right data, and reports that help you make decisions instead of hunting for numbers.",
     icon: "database",
@@ -199,11 +243,11 @@ export const services: ServiceItem[] = [
   },
   {
     slug: "3d-animation-and-graphics",
-    title: "3D Animation & Graphics",
+    title: "3D Animation & Graphics in Ghana",
     shortTitle: "3D & Graphics",
     eyebrow: "Visual production",
     summary:
-      "Product visuals, motion and brand assets that make your work memorable.",
+      "Product visuals, motion and brand assets made in Ghana that make your work memorable.",
     description:
       "From 3D product animation to posters and social media graphics, our design team helps businesses present their work clearly and professionally. We handle the full pipeline — modelling, lighting, rendering and final delivery — so you get assets that are ready for the web, print and social.",
     icon: "cube",
@@ -235,11 +279,11 @@ export const services: ServiceItem[] = [
   },
   {
     slug: "hardware-and-it-support",
-    title: "IT & Software Support",
+    title: "IT & Software Support in Ghana",
     shortTitle: "IT & Software",
     eyebrow: "Support & servicing",
     summary:
-      "Hardware, networks and business software support for offices, schools and shops.",
+      "Hardware, networks and business software support for offices, schools and shops across Ghana.",
     description:
       "We help teams choose, set up and maintain the hardware and systems they rely on every day — from workstations and networking to software installation, backups and troubleshooting. We also service and support business software including Microsoft Excel, TallyPrime, Manager.io, Infor SunSystems and QuickBooks, from setup and troubleshooting to reporting and training.",
     icon: "wrench",

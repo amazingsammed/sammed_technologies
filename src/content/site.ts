@@ -9,9 +9,11 @@ export const site = {
     "Sammedtech",
   ],
   description:
-    "Sammed Technologies is a registered software company in Kumasi, Ghana. We build web, mobile, desktop and business systems, and service software including Excel, TallyPrime, Manager.io, Infor SunSystems and QuickBooks.",
+    "Sammed Technologies is a software development company in Kumasi, Ghana. We build web, mobile, desktop and business systems, and service software including Excel, TallyPrime, Manager.io, Infor SunSystems and QuickBooks.",
+  seoDescription:
+    "Software development company in Kumasi, Ghana. Sammed Technologies builds web, mobile, desktop and business systems for organisations across Ghana.",
   shortDescription:
-    "Registered software company in Kumasi, Ghana. Web, mobile, desktop and business systems, plus software servicing for Excel, TallyPrime, Manager.io, Infor SunSystems and QuickBooks.",
+    "Software development company in Kumasi, Ghana. Web, mobile, desktop and business systems, plus software servicing for Excel, TallyPrime, Manager.io, Infor SunSystems and QuickBooks.",
   url: "https://sammedtech.com",
   formerDomain: "sammedtechnologies.com",
   founderLinkedin:
@@ -27,6 +29,7 @@ export const site = {
   playStoreUrl:
     "https://play.google.com/store/apps/dev?id=6645321236975902974",
   nav: [
+    { label: "Products", href: "/products" },
     { label: "Services", href: "/services" },
     { label: "Apps", href: "/apps" },
     { label: "Work", href: "/work" },

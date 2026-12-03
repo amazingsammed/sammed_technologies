@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import {
   ArrowRight,
   Check,
@@ -233,13 +234,14 @@ export default function AboutPage() {
         <Container>
           <div className="grid items-center gap-10 rounded-[2rem] border border-ink/10 bg-white p-6 shadow-card sm:p-10 lg:grid-cols-[0.55fr_1fr] lg:gap-14">
             <div className="relative mx-auto w-full max-w-xs">
-              <div className="aspect-square overflow-hidden rounded-[2rem] bg-ink p-6">
-                <div className="pointer-events-none absolute inset-0 grid-lines opacity-60" />
-                <div className="relative grid h-full place-items-center">
-                  <span className="text-5xl font-semibold tracking-tight text-accent">
-                    ST
-                  </span>
-                </div>
+              <div className="relative aspect-square overflow-hidden rounded-[2rem] border border-ink/10 bg-ink shadow-lift">
+                <Image
+                  src="/founder-sammed-twumasi.jpg"
+                  alt="Sammed Twumasi, founder of Sammed Technologies"
+                  width={200}
+                  height={200}
+                  className="h-full w-full object-cover"
+                />
               </div>
               <div className="absolute -bottom-4 -right-4 rounded-2xl bg-accent px-4 py-2 text-xs font-semibold text-ink shadow-lg">
                 Founder

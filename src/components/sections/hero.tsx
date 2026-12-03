@@ -21,16 +21,17 @@ export function Hero() {
             </Badge>
 
             <h1 className="mt-6 max-w-[15ch] text-[2.6rem] font-semibold leading-[1.02] tracking-tight text-white sm:text-6xl lg:text-[4.25rem]">
-              Software built in Kumasi.{" "}
+              Software development in Kumasi.{" "}
               <span className="mt-1 block text-accent">
                 Used across Ghana.
               </span>
             </h1>
 
             <p className="mt-6 max-w-xl text-base leading-relaxed text-white/60 sm:text-lg">
-              Sammed Technologies is a full-stack software firm building web
-              platforms, mobile apps, desktop tools and business systems — with
-              six apps live on Google Play and 250,000+ downloads.
+              Sammed Technologies is a software development company in Ghana,
+              building web platforms, mobile apps, desktop tools and business
+              systems — with six apps live on Google Play and 250,000+
+              downloads.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

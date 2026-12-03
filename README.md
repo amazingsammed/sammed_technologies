@@ -61,13 +61,35 @@ npm run start
 | Route | Description |
 | --- | --- |
 | `/` | Homepage, including the Mini POS and School Manager product sections |
+| `/products` | Product overview for Mini POS and School Manager |
+| `/products/mini-pos` | Mini POS landing page (POS, inventory and accounting) |
+| `/products/school-manager` | School Manager landing page (school management and fees) |
 | `/services` | Service overview |
-| `/services/[slug]` | Individual service pages |
+| `/services/[slug]` | Individual service pages, including custom software |
+| `/software-development-kumasi` | Kumasi location and contact page |
 | `/apps` | Google Play catalogue |
 | `/work` | App case studies |
 | `/about` | Studio story and founder |
 | `/contact` | WhatsApp / email project brief |
 | `/privacy` | Website and app privacy notes |
+
+## Keyword map
+
+Each keyword has one primary landing page so the pages do not compete with each
+other. Keep new copy aligned with this map when editing.
+
+| Keyword | Landing page |
+| --- | --- |
+| Software development company in Ghana | `/` |
+| Custom software development in Ghana | `/services/custom-software-development` |
+| Mobile app development in Ghana | `/services/mobile-app-development` |
+| Web application development Ghana | `/services/web-and-software-development` |
+| School management system Ghana | `/products/school-manager` |
+| POS software Ghana | `/products/mini-pos` |
+| Inventory management software Ghana | `/products/mini-pos` |
+| Accounting software for small businesses Ghana | `/products/mini-pos` |
+| School fees management software Ghana | `/products/school-manager` |
+| Software developers in Kumasi | `/software-development-kumasi` |
 
 ## Editing content
 
@@ -75,7 +97,7 @@ All copy and data live in `src/content/`:
 
 - `site.ts` — company details, nav, stats, contact helpers
 - `apps.ts` — the Google Play apps, icons, screenshots and download figures
-- `products.ts` — Mini POS and School Manager product details, links and highlights used by the homepage sections
+- `products.ts` — Mini POS and School Manager product details, links, modules, FAQs and pricing used by the homepage, product index and landing pages
 - `services.ts` — service descriptions, deliverables, tools and outcomes
 - `technologies.ts` — framework cards used in the homepage toolkit section
 - `work.ts` — case studies used on `/work`
@@ -88,6 +110,7 @@ update the paths in `apps.ts` if the listings change.
 - `public/samtech_logo.png` — full wolf lockup with wordmark and tagline
 - `public/wolf-mark.png` — square wolf mark used in the header, footer and about card
 - `public/wolf-icon.png` — favicon / app icon
+- `public/founder-sammed-twumasi.jpg` — founder portrait used on `/about` (stored locally because LinkedIn CDN URLs are signed and expire)
 - `public/og.png` — 1200×630 social preview image
 
 
@@ -96,7 +119,7 @@ update the paths in `apps.ts` if the listings change.
 - Per-page metadata and canonicals via `src/lib/metadata.ts`
 - Open Graph / Twitter image at `public/og.png`
 - `app/sitemap.ts`, `app/robots.ts`, `app/manifest.ts` and generated icons
-- JSON-LD for the organisation, website, services, mobile applications and Mini POS
+- JSON-LD for the organisation, website, services, mobile applications, products, FAQs and breadcrumbs
 - Brand name variants (`Sammed Technology`, `Sammed Tech`, `Sammedtech`) in the
   organisation schema, keywords and footer
 - A domain-migration reference: `site.formerDomain` (`sammedtechnologies.com`)
