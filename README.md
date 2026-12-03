@@ -77,15 +77,78 @@ update the paths in `apps.ts` if the listings change.
 
 - Per-page metadata and canonicals via `src/lib/metadata.ts`
 - Open Graph / Twitter image at `public/og.png`
-- `app/sitemap.ts` and `app/robots.ts`
+- `app/sitemap.ts`, `app/robots.ts`, `app/manifest.ts` and generated icons
 - JSON-LD for the organisation, website, services and mobile applications
+- Brand name variants (`Sammed Technology`, `Sammed Tech`, `Sammedtech`) in the
+  organisation schema, keywords and footer
+- A domain-migration reference: `site.formerDomain` (`sammedtechnologies.com`)
+  is stated in the footer, the organisation schema
+  (`disambiguatingDescription`) and `public/llms.txt`
+- `public/llms.txt` for AI assistants and answer engines
 
-The production domain is **https://sammedtech.com**, set in `src/content/site.ts` (`site.url`).
+The canonical production origin is **https://sammedtech.com** (no `www`), set in
+`src/content/site.ts` (`site.url`). `www.sammedtech.com` permanently redirects
+to it via `next.config.ts`.
+
+### Verify ownership (Search Console / Bing)
+
+Set these environment variables in the hosting dashboard, then redeploy:
+
+| Variable | Purpose |
+| --- | --- |
+| `GOOGLE_SITE_VERIFICATION` | Google Search Console "HTML tag" verification token |
+| `BING_SITE_VERIFICATION` | Bing Webmaster Tools `msvalidate.01` token |
+
+They render as `<meta name="google-site-verification">` and
+`<meta name="msvalidate.01">` on every page.
+
+### IndexNow
+
+`npm run seo:indexnow` reads the live sitemap and submits every URL to IndexNow
+(Bing, Yandex, Seznam). The key is `public/9f2c4b7e8a1d43c6b5e07f2a86d9135c.txt`.
+Google ignores IndexNow, so always submit the sitemap in Search Console too.
 
 ## Deployment
 
 The project deploys as a standard Next.js app (Vercel, Netlify or any Node host).
 Run `npm run build` and start with `npm run start`.
+
+### Launch checklist for sammedtech.com
+
+Code cannot submit a site to search engines on its own. These steps are required
+once, in order:
+
+1. **Make the apex domain primary in Vercel.** Project → Settings → Domains:
+   add both `sammedtech.com` and `www.sammedtech.com`, then set
+   `sammedtech.com` as the primary domain. Right now `sammedtech.com` redirects
+   *to* `www`, which contradicts the canonicals and sitemap.
+2. **Retire the old site.** `sammedtechnologies.com` and
+   `sammedtechnology.vercel.app` still serve the previous website and currently
+   outrank the new domain for "Sammed Technologies". In the old Vercel project,
+   set the domain to **Redirect to another domain** →
+   `https://sammedtech.com` (301). If the old project cannot be edited, redirect
+   it at the registrar/DNS level. The site now states in the footer, JSON-LD and
+   `llms.txt` that the old domain is retired, so finish this step first; do not
+   hyperlink `sammedtechnologies.com` from the new site.
+3. **Google Search Console.** Add a Domain property for `sammedtech.com`
+   (DNS TXT verification covers every subdomain and survives host changes).
+   Submit `https://sammedtech.com/sitemap.xml`.
+4. **Migrate signals from the old domain.** Verify `sammedtechnologies.com` in
+   Search Console, then use **Settings → Change of address** to point it at
+   `sammedtech.com`. This is the fastest way to move brand rankings.
+5. **Bing Webmaster Tools.** Add the site (or import from Search Console), set
+   `BING_SITE_VERIFICATION`, submit the sitemap and run
+   `npm run seo:indexnow`.
+6. **Google Business Profile.** Create/claim "Sammed Technologies" in Kumasi with
+   the website, phone and address. Brand searches in Ghana show the map pack
+   above organic results.
+7. **Point every profile at the new domain:** Google Play developer page website,
+   founder and company LinkedIn, GitHub repository homepage, email signatures.
+   Consistent inbound links are what convince Google that `sammedtech.com` is the
+   company's real home.
+8. Validate the JSON-LD at <https://search.google.com/test/rich-results> and
+   request indexing for the homepage in Search Console.
+
 
 ## Contact
 

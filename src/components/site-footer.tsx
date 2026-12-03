@@ -33,6 +33,14 @@ export function SiteFooter() {
               Software servicing for Excel, TallyPrime, Manager.io, Infor
               SunSystems and QuickBooks.
             </p>
+            <p className="mt-3 max-w-xs text-xs leading-relaxed text-white/45">
+              Sammed Technologies is also known as Sammed Technology or Sammed
+              Tech. Official site: sammedtech.com.
+            </p>
+            <p className="mt-2 max-w-xs text-xs leading-relaxed text-white/45">
+              Formerly {site.formerDomain}, which has been retired and is no
+              longer active. sammedtech.com is our only official website.
+            </p>
             <div className="mt-6 flex flex-col gap-3 text-sm text-white/60">
               <a
                 href={site.phoneHref}

@@ -10,6 +10,19 @@ import "./globals.css";
 const defaultTitle =
   "Sammed Technologies — Software development in Kumasi, Ghana";
 
+// Search-engine ownership verification. Set these in the host's environment
+// variables once the domain is added to Google Search Console / Bing Webmaster
+// Tools; no code change or redeploy of content is needed beyond the env vars.
+const verification: NonNullable<Metadata["verification"]> = {
+  google: process.env.GOOGLE_SITE_VERIFICATION,
+};
+
+if (process.env.BING_SITE_VERIFICATION) {
+  verification.other = {
+    "msvalidate.01": process.env.BING_SITE_VERIFICATION,
+  };
+}
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
@@ -19,6 +32,13 @@ export const metadata: Metadata = {
   description: site.description,
   applicationName: site.name,
   keywords: [
+    "Sammed Technologies",
+    "Sammed Technology",
+    "Sammed Tech",
+    "Sammedtech",
+    "sammedtech.com",
+    "Sammed Technologies Ghana",
+    "Sammed Technologies Kumasi",
     "software company Ghana",
     "software development Kumasi",
     "web development Ghana",
@@ -39,12 +59,12 @@ export const metadata: Metadata = {
     "business systems Ghana",
     "database development Ghana",
     "3D animation Ghana",
-    "Sammed Technologies",
   ],
   authors: [{ name: site.name, url: site.url }],
   creator: site.name,
   publisher: site.name,
   category: "technology",
+  verification,
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
@@ -79,10 +99,6 @@ export const metadata: Metadata = {
       "max-video-preview": -1,
     },
   },
-  icons: {
-    icon: [{ url: "/wolf-icon.png", type: "image/png" }],
-    apple: "/wolf-icon.png",
-  },
 };
 
 export const viewport: Viewport = {
@@ -98,11 +114,12 @@ const jsonLd = {
       "@type": "Organization",
       "@id": `${site.url}/#organization`,
       name: site.name,
+      alternateName: [...site.alternateNames],
       url: site.url,
       logo: `${site.url}/wolf-icon.png`,
       email: site.email,
       telephone: "+233509912357",
-      foundingDate: "2023",
+      foundingDate: String(site.founded),
       founder: {
         "@type": "Person",
         name: "Sammed Twumasi",
@@ -110,11 +127,26 @@ const jsonLd = {
         sameAs: [site.founderLinkedin],
       },
       description: site.shortDescription,
+      disambiguatingDescription: `Formerly ${site.formerDomain}. That domain has been retired and is no longer active; ${site.url.replace("https://", "")} is the company's only official website.`,
+      slogan: "Software built in Kumasi. Used across Ghana.",
       address: {
         "@type": "PostalAddress",
         streetAddress: "Daisy Street, Pankrono",
         addressLocality: "Kumasi",
+        addressRegion: "Ashanti",
         addressCountry: "GH",
+      },
+      areaServed: {
+        "@type": "Country",
+        name: "Ghana",
+      },
+      contactPoint: {
+        "@type": "ContactPoint",
+        contactType: "customer service",
+        telephone: "+233509912357",
+        email: site.email,
+        areaServed: "GH",
+        availableLanguage: ["en"],
       },
       knowsAbout: [
         "Flutter",
@@ -131,13 +163,14 @@ const jsonLd = {
         "Infor SunSystems",
         "QuickBooks",
       ],
-      sameAs: [site.playStoreUrl],
+      sameAs: [site.playStoreUrl, site.founderLinkedin],
     },
     {
       "@type": "WebSite",
       "@id": `${site.url}/#website`,
       url: site.url,
       name: site.name,
+      alternateName: [...site.alternateNames],
       description: site.shortDescription,
       publisher: { "@id": `${site.url}/#organization` },
       inLanguage: "en-GH",

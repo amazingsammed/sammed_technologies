@@ -1,11 +1,19 @@
 export const site = {
   name: "Sammed Technologies",
   shortName: "Sammed",
+  alternateNames: [
+    "Sammed Technology",
+    "Sammed Tech",
+    "Sammed Technologies Ghana",
+    "Sammed Technologies Kumasi",
+    "Sammedtech",
+  ],
   description:
     "Sammed Technologies is a registered software company in Kumasi, Ghana. We build web, mobile, desktop and business systems, and service software including Excel, TallyPrime, Manager.io, Infor SunSystems and QuickBooks.",
   shortDescription:
     "Registered software company in Kumasi, Ghana. Web, mobile, desktop and business systems, plus software servicing for Excel, TallyPrime, Manager.io, Infor SunSystems and QuickBooks.",
   url: "https://sammedtech.com",
+  formerDomain: "sammedtechnologies.com",
   founderLinkedin:
     "https://www.linkedin.com/in/sammed-twumasi-71a742270/",
   email: "sammedtechnologies@gmail.com",
