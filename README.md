@@ -23,6 +23,23 @@ Pankrono, Kumasi. Our work covers:
 - Software servicing for Microsoft Excel, TallyPrime, Manager.io, Infor SunSystems and QuickBooks
 - IT hardware, networking and support
 
+## Products
+
+### Mini POS
+
+Full-stack point-of-sale, inventory and accounting workspace for businesses in
+Ghana: <https://mpos.sammedtech.com/>.
+
+### School Manager
+
+School administration workspace for primary and secondary schools:
+<https://school.sammedtech.com/>. It covers admissions, staff, classes and
+subjects, term billing, receipts and reversals, promotion and announcements.
+
+Both products are driven by `src/content/products.ts` and rendered by
+`src/components/sections/products.tsx`, which emits `SoftwareApplication` JSON-LD
+for each one. Add a product to the `products` array to give it a homepage block.
+
 ## Getting started
 
 ```bash
@@ -43,7 +60,7 @@ npm run start
 
 | Route | Description |
 | --- | --- |
-| `/` | Homepage |
+| `/` | Homepage, including the Mini POS and School Manager product sections |
 | `/services` | Service overview |
 | `/services/[slug]` | Individual service pages |
 | `/apps` | Google Play catalogue |
@@ -58,6 +75,7 @@ All copy and data live in `src/content/`:
 
 - `site.ts` — company details, nav, stats, contact helpers
 - `apps.ts` — the Google Play apps, icons, screenshots and download figures
+- `products.ts` — Mini POS and School Manager product details, links and highlights used by the homepage sections
 - `services.ts` — service descriptions, deliverables, tools and outcomes
 - `technologies.ts` — framework cards used in the homepage toolkit section
 - `work.ts` — case studies used on `/work`
@@ -78,7 +96,7 @@ update the paths in `apps.ts` if the listings change.
 - Per-page metadata and canonicals via `src/lib/metadata.ts`
 - Open Graph / Twitter image at `public/og.png`
 - `app/sitemap.ts`, `app/robots.ts`, `app/manifest.ts` and generated icons
-- JSON-LD for the organisation, website, services and mobile applications
+- JSON-LD for the organisation, website, services, mobile applications and Mini POS
 - Brand name variants (`Sammed Technology`, `Sammed Tech`, `Sammedtech`) in the
   organisation schema, keywords and footer
 - A domain-migration reference: `site.formerDomain` (`sammedtechnologies.com`)

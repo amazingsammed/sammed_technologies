@@ -20,7 +20,7 @@ export const site = {
   phone: "+233 50 991 2357",
   phoneHref: "tel:+233509912357",
   whatsapp: "233509912357",
-  address: "Daisy Street, Pankrono, Kumasi, Ghana",
+  address: "Kumasi, Ghana",
   addressShort: "Pankrono, Kumasi",
   hours: "Monday–Friday, 9:00–17:00 GMT",
   founded: 2023,

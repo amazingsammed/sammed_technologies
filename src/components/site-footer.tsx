@@ -5,6 +5,7 @@ import { Container } from "@/components/container";
 import { LinkedinIcon } from "@/components/linkedin-icon";
 import { Logo } from "@/components/logo";
 import { apps } from "@/content/apps";
+import { miniPos, schoolManager } from "@/content/products";
 import { services } from "@/content/services";
 import { site } from "@/content/site";
 
@@ -100,6 +101,28 @@ export function SiteFooter() {
                 >
                   Apps
                 </Link>
+              </li>
+              <li>
+                <a
+                  href={miniPos.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-white/65 transition-colors hover:text-white"
+                >
+                  Mini POS
+                  <ArrowUpRight className="h-3 w-3" />
+                </a>
+              </li>
+              <li>
+                <a
+                  href={schoolManager.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-white/65 transition-colors hover:text-white"
+                >
+                  School Manager
+                  <ArrowUpRight className="h-3 w-3" />
+                </a>
               </li>
               <li>
                 <Link

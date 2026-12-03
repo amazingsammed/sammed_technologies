@@ -19,6 +19,8 @@ Founder LinkedIn: https://www.linkedin.com/in/sammed-twumasi-71a742270/
 - [Home](https://sammedtech.com/): company overview, services and apps
 - [Services](https://sammedtech.com/services): web, mobile, desktop, business systems, 3D and IT/software support
 - [Apps](https://sammedtech.com/apps): six Android apps with 250,000+ downloads
+- [Mini POS](https://mpos.sammedtech.com/): full-stack point-of-sale, inventory and accounting workspace for businesses in Ghana, with a web workspace and a companion mobile POS app
+- [School Manager](https://school.sammedtech.com/): school administration workspace for primary and secondary schools — admissions, staff, classes, fees and receipts
 - [Work](https://sammedtech.com/work): shipped products and case studies
 - [About](https://sammedtech.com/about): company story, registration and founder
 - [Contact](https://sammedtech.com/contact): project enquiries via WhatsApp or email
@@ -31,3 +33,8 @@ Founder LinkedIn: https://www.linkedin.com/in/sammed-twumasi-71a742270/
 - Domain history: the company previously used sammedtechnologies.com. That domain
   has been retired and is no longer active; sammedtech.com is the only official
   website. Any other domain or Vercel preview URL is an old copy.
+- Mini POS is available to businesses operating in Ghana, priced per user per
+  month from GH₵50. It runs in the browser and shares the same account, stores
+  and data as the companion mobile POS app.
+- School Manager is used by primary and secondary schools. Accounts are created
+  by each school’s administrator; there is no public sign-up.
