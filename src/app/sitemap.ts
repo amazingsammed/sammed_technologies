@@ -32,12 +32,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     })),
     {
-      url: `${site.url}/software-development-kumasi`,
-      lastModified,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
       url: `${site.url}/apps`,
       lastModified,
       changeFrequency: "weekly",

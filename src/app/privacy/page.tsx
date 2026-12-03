@@ -108,7 +108,7 @@ export default function PrivacyPage() {
                   >
                     {site.phone}
                   </a>
-                  . Our office is at {site.address}.
+                  . We are based in {site.address}.
                 </p>
               </div>
             </div>

@@ -15,7 +15,7 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = pageMetadata({
   title: "Our work",
   description:
-    "Case studies from Sammed Technologies: WAEC Past Questions, My Storekeeper and Past Question WASSCE 2025 — designed, built and shipped from Kumasi.",
+    "Case studies from Sammed Technologies: WAEC Past Questions, My Storekeeper and Past Question WASSCE 2025 — designed, built and shipped from Ghana.",
   path: "/work",
 });
 

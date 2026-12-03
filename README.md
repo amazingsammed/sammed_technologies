@@ -1,7 +1,7 @@
 # Sammed Technologies
 
 Official website for **Sammed Technologies** — a registered software company in
-Pankrono, Kumasi, Ghana. We build web, mobile, desktop and business systems, and
+Ghana. We build web, mobile, desktop and business systems, and
 provide software servicing for Microsoft Excel, TallyPrime, Manager.io, Infor
 SunSystems and QuickBooks. The site presents our services, apps on Google Play,
 selected work and contact details.
@@ -16,8 +16,7 @@ selected work and contact details.
 
 ## Company
 
-Sammed Technologies is a registered software company in Ghana, based in
-Pankrono, Kumasi. Our work covers:
+Sammed Technologies is a registered software company in Ghana. Our work covers:
 
 - Web, mobile, desktop and business systems development
 - Software servicing for Microsoft Excel, TallyPrime, Manager.io, Infor SunSystems and QuickBooks
@@ -66,7 +65,6 @@ npm run start
 | `/products/school-manager` | School Manager landing page (school management and fees) |
 | `/services` | Service overview |
 | `/services/[slug]` | Individual service pages, including custom software |
-| `/software-development-kumasi` | Kumasi location and contact page |
 | `/apps` | Google Play catalogue |
 | `/work` | App case studies |
 | `/about` | Studio story and founder |
@@ -89,7 +87,6 @@ other. Keep new copy aligned with this map when editing.
 | Inventory management software Ghana | `/products/mini-pos` |
 | Accounting software for small businesses Ghana | `/products/mini-pos` |
 | School fees management software Ghana | `/products/school-manager` |
-| Software developers in Kumasi | `/software-development-kumasi` |
 
 ## Editing content
 
@@ -109,7 +106,12 @@ update the paths in `apps.ts` if the listings change.
 
 - `public/samtech_logo.png` — full wolf lockup with wordmark and tagline
 - `public/wolf-mark.png` — square wolf mark used in the header, footer and about card
-- `public/wolf-icon.png` — favicon / app icon
+- `public/wolf-icon.png` — wolf app icon
+- `public/favicon.ico`, `public/favicon-48.png`, `public/favicon-96.png`,
+  `public/favicon-192.png`, `public/favicon-512.png` and
+  `public/apple-touch-icon.png` — favicon set used by browsers, Google Search and
+  the web app manifest. `src/app/icon.png`, `src/app/apple-icon.png` and
+  `src/app/favicon.ico` are the Next.js file-convention copies.
 - `public/founder-sammed-twumasi.jpg` — founder portrait used on `/about` (stored locally because LinkedIn CDN URLs are signed and expire)
 - `public/og.png` — 1200×630 social preview image
 
@@ -119,7 +121,12 @@ update the paths in `apps.ts` if the listings change.
 - Per-page metadata and canonicals via `src/lib/metadata.ts`
 - Open Graph / Twitter image at `public/og.png`
 - `app/sitemap.ts`, `app/robots.ts`, `app/manifest.ts` and generated icons
+- Favicon set (`/favicon.ico`, PNG sizes from 48 to 512 and an Apple touch icon)
+  linked from `src/app/layout.tsx`; Google Search requires a crawlable favicon
+  on the home page and may take a few weeks to show it
 - JSON-LD for the organisation, website, services, mobile applications, products, FAQs and breadcrumbs
+- `ItemList` of `SiteNavigationElement` entries (Products, Services, Apps, Work,
+  About, Contact) to describe the primary navigation and support sitelinks
 - Brand name variants (`Sammed Technology`, `Sammed Tech`, `Sammedtech`) in the
   organisation schema, keywords and footer
 - A domain-migration reference: `site.formerDomain` (`sammedtechnologies.com`)
@@ -180,8 +187,8 @@ once, in order:
 5. **Bing Webmaster Tools.** Add the site (or import from Search Console), set
    `BING_SITE_VERIFICATION`, submit the sitemap and run
    `npm run seo:indexnow`.
-6. **Google Business Profile.** Create/claim "Sammed Technologies" in Kumasi with
-   the website, phone and address. Brand searches in Ghana show the map pack
+6. **Google Business Profile.** Create/claim "Sammed Technologies" in Ghana with
+   the website, phone and service area. Brand searches in Ghana show the map pack
    above organic results.
 7. **Point every profile at the new domain:** Google Play developer page website,
    founder and company LinkedIn, GitHub repository homepage, email signatures.
@@ -196,5 +203,5 @@ once, in order:
 - Website: https://sammedtech.com
 - Email: sammedtechnologies@gmail.com
 - Phone / WhatsApp: +233 50 991 2357
-- Address: Daisy Street, Pankrono, Kumasi, Ghana
+- Location: Ghana
 - Founder LinkedIn: https://www.linkedin.com/in/sammed-twumasi-71a742270/

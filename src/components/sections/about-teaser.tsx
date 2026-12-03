@@ -47,7 +47,7 @@ export function AboutTeaser() {
 
                 <div className="absolute inset-x-6 bottom-6 flex flex-wrap gap-2 sm:inset-x-8 sm:bottom-8">
                   <span className="rounded-full bg-white/10 px-3 py-1.5 text-xs text-white/70 backdrop-blur">
-                    Kumasi, Ghana
+                    Ghana
                   </span>
                   <span className="rounded-full bg-white/10 px-3 py-1.5 text-xs text-white/70 backdrop-blur">
                     Full-stack
@@ -69,7 +69,7 @@ export function AboutTeaser() {
                   <span className="text-brand-600">long memory.</span>
                 </>
               }
-              description="Sammed Technologies is a registered software company in Ghana. We started in Kumasi in 2023 with a simple goal: build software that is useful, dependable and priced for the businesses around us — not just for companies with big budgets."
+              description="Sammed Technologies is a registered software company in Ghana. We started in 2023 with a simple goal: build software that is useful, dependable and priced for the businesses around us — not just for companies with big budgets."
             />
             <p className="mt-5 text-sm leading-relaxed text-ink/60">
               Today we work across web platforms, mobile apps, desktop tools,

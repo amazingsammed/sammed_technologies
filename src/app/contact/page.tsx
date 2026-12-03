@@ -16,7 +16,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = pageMetadata({
   title: "Contact",
   description:
-    "Start a project with Sammed Technologies in Kumasi. Reach us on WhatsApp, email or phone — we reply within one working day.",
+    "Start a project with Sammed Technologies in Ghana. Reach us on WhatsApp, email or phone — we reply within one working day.",
   path: "/contact",
 });
 
@@ -120,17 +120,11 @@ export default function ContactPage() {
                     <MapPin className="h-4 w-4" />
                   </span>
                   <div>
-                    <p className="text-sm font-semibold text-ink">Office</p>
+                    <p className="text-sm font-semibold text-ink">Location</p>
                     <p className="mt-1 text-sm text-ink/60">{site.address}</p>
-                    <a
-                      href="https://www.google.com/maps/search/?api=1&query=Pankrono+Kumasi+Ghana"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-2 inline-flex items-center gap-1 text-xs font-medium text-brand-700 hover:text-brand-800"
-                    >
-                      Open in Maps
-                      <ArrowUpRight className="h-3 w-3" />
-                    </a>
+                    <p className="mt-1 text-xs text-ink/40">
+                      We work with organisations nationwide and remotely.
+                    </p>
                   </div>
                 </div>
                 <div className="mt-4 flex items-start gap-3 border-t border-ink/5 pt-4">

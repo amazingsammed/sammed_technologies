@@ -17,13 +17,13 @@ export function Hero() {
         <div className="grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
           <div>
             <Badge tone="dark" dot>
-              Kumasi, Ghana · Since {site.founded}
+              Software made in Ghana · Since {site.founded}
             </Badge>
 
             <h1 className="mt-6 max-w-[15ch] text-[2.6rem] font-semibold leading-[1.02] tracking-tight text-white sm:text-6xl lg:text-[4.25rem]">
-              Software development in Kumasi.{" "}
+              Software development in Ghana.{" "}
               <span className="mt-1 block text-accent">
-                Used across Ghana.
+                Built for how you work.
               </span>
             </h1>
 

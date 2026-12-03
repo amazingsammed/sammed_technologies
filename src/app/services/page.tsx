@@ -13,7 +13,7 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = pageMetadata({
   title: "Services",
   description:
-    "Custom software and web application development, mobile apps, desktop applications, business systems, 3D animation and IT and software support from Sammed Technologies in Kumasi, Ghana.",
+    "Custom software and web application development, mobile apps, desktop applications, business systems, 3D animation and IT and software support from Sammed Technologies in Ghana.",
   path: "/services",
 });
 

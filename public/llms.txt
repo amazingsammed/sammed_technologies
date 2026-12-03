@@ -1,13 +1,13 @@
 # Sammed Technologies
 
 > Sammed Technologies (also written Sammed Technology, Sammed Tech or Sammedtech)
-> is a software development company in Pankrono, Kumasi, Ghana, founded in 2023.
+> is a software development company in Ghana, founded in 2023.
 > It builds web platforms, mobile apps, Windows desktop tools and business
 > systems, and services business software including Microsoft Excel, TallyPrime,
 > Manager.io, Infor SunSystems and QuickBooks.
 
 Official website: https://sammedtech.com
-Location: Daisy Street, Pankrono, Kumasi, Ashanti Region, Ghana
+Location: Ghana
 Email: sammedtechnologies@gmail.com
 Phone / WhatsApp: +233 50 991 2357
 Google Play developer page: https://play.google.com/store/apps/dev?id=6645321236975902974
@@ -22,7 +22,6 @@ Founder LinkedIn: https://www.linkedin.com/in/sammed-twumasi-71a742270/
 - [Products](https://sammedtech.com/products): Mini POS and School Manager
 - [Mini POS](https://sammedtech.com/products/mini-pos): POS, inventory and accounting software for Ghanaian businesses; the app is at https://mpos.sammedtech.com/
 - [School Manager](https://sammedtech.com/products/school-manager): school management system for primary and secondary schools in Ghana; the app is at https://school.sammedtech.com/
-- [Software development in Kumasi](https://sammedtech.com/software-development-kumasi): location, services and contact details
 - [Work](https://sammedtech.com/work): shipped products and case studies
 - [About](https://sammedtech.com/about): company story, registration and founder
 - [Contact](https://sammedtech.com/contact): project enquiries via WhatsApp or email

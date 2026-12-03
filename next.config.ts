@@ -12,6 +12,11 @@ const nextConfig: NextConfig = {
         destination: "https://sammedtech.com/:path*",
         permanent: true,
       },
+      {
+        source: "/software-development-kumasi",
+        destination: "/services",
+        permanent: true,
+      },
     ];
   },
   experimental: {

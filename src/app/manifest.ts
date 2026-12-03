@@ -3,7 +3,7 @@ import { site } from "@/content/site";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: `${site.name} — Software development in Kumasi, Ghana`,
+    name: `${site.name} — Software development in Ghana`,
     short_name: site.shortName,
     description: site.shortDescription,
     start_url: "/",
@@ -15,14 +15,20 @@ export default function manifest(): MetadataRoute.Manifest {
     categories: ["business", "developer", "productivity"],
     icons: [
       {
-        src: "/wolf-icon.png",
-        sizes: "256x256",
+        src: "/favicon-192.png",
+        sizes: "192x192",
         type: "image/png",
         purpose: "any",
       },
       {
-        src: "/wolf-mark.png",
-        sizes: "256x256",
+        src: "/favicon-512.png",
+        sizes: "512x512",
+        type: "image/png",
+        purpose: "any",
+      },
+      {
+        src: "/favicon-512.png",
+        sizes: "512x512",
         type: "image/png",
         purpose: "maskable",
       },

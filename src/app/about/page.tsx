@@ -25,7 +25,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = pageMetadata({
   title: "About",
   description:
-    "Sammed Technologies is a registered software company in Pankrono, Kumasi, Ghana. Founded in 2023, we build web platforms, mobile apps, desktop tools and business systems, and service Excel, TallyPrime, Manager.io, Infor SunSystems and QuickBooks.",
+    "Sammed Technologies is a registered software company in Ghana. Founded in 2023, we build web platforms, mobile apps, desktop tools and business systems, and service Excel, TallyPrime, Manager.io, Infor SunSystems and QuickBooks.",
   path: "/about",
 });
 
@@ -63,7 +63,7 @@ export default function AboutPage() {
         eyebrow="About Sammed"
         title={
           <>
-            Built in Kumasi. Working across{" "}
+            Built in Ghana. Working across{" "}
             <span className="text-accent">Ghana and beyond.</span>
           </>
         }
@@ -98,7 +98,7 @@ export default function AboutPage() {
               <SectionHeading
                 eyebrow="Our story"
                 title="A small studio with a long memory."
-                description="Sammed Technologies is a registered software company that began in 2023 in Pankrono, Kumasi, with a laptop, a few ideas and a stubborn belief that Ghanaian organisations deserve software built for how they actually work."
+                description="Sammed Technologies is a registered software company that began in 2023 in Ghana with a laptop, a few ideas and a stubborn belief that Ghanaian organisations deserve software built for how they actually work."
               />
               <div className="mt-6 space-y-4 text-base leading-relaxed text-ink/65">
                 <p>
